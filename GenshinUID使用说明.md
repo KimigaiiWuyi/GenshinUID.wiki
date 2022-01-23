@@ -33,7 +33,7 @@
 + 绑定uid/mysid（以此支持@群友查询他的信息）
 + 全部重签
 
-# 丨安装（HoshinoBot）
+# 丨安装（[HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot) ）
 1、在hoshino/modules目录下执行
 ```sh
 $ git clone https://github.com/KimigaiiWuyi/GenshinUID.git
@@ -45,6 +45,22 @@ $ pip3 install -r requirements.txt
 3、在hoshino/config的__bot__.py文件中，添加GenshinUID
 
 4、启动HoshinoBot后，私聊机器人，发送
+
+添加 cookies
+注意事项：可以添加多条，但一次只能添加一条，添加两个字的之后必须带有空格，cookies填入你自己的，并且不要泄露给任何人，如果添加了错误的cookies，会导致一系列问题，如果想删除错误的cookies，请操作sqlite数据库完成，目前已实现Cookies校验，如果校验失败，请检查Cookies是否按照格式输入。
+
+5、进入机器人在的群聊，即可正常使用本插件。
+
+# 丨安装（[NoneBot2](https://github.com/nonebot/nonebot2)）
+1、在插件目录文件夹下执行
+
+$ git clone -b nonebot2 https://github.com/KimigaiiWuyi/GenshinUID.git
+2、进入GenshinUID文件夹内，安装依赖库
+
+$ pip3 install -r requirements.txt
+3、在Nonebot2的Bot.py文件中，添加GenshinUID的插件目录加载代码。
+
+4、启动NoneBot2后，私聊机器人，发送
 
 添加 cookies
 注意事项：可以添加多条，但一次只能添加一条，添加两个字的之后必须带有空格，cookies填入你自己的，并且不要泄露给任何人，如果添加了错误的cookies，会导致一系列问题，如果想删除错误的cookies，请操作sqlite数据库完成，目前已实现Cookies校验，如果校验失败，请检查Cookies是否按照格式输入。
