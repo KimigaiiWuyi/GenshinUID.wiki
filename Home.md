@@ -81,7 +81,8 @@ if(ask==true)
 else
     {msg='Cancel'}
 ```
-1、复制上面全部代码，然后打开https://bbs.mihoyo.com/ys/
-2、在页面上右键检查或者Ctrl+Shift+i
-3、选择控制台（Console），粘贴，回车，在弹出的窗口点确认（点完自动复制）
-4、然后在和机器人的私聊窗口，粘贴发送即可
+
+1. 复制上面全部代码，然后打开https://bbs.mihoyo.com/ys/
+2. 在页面上右键检查或者Ctrl+Shift+i
+3. 选择控制台（Console），粘贴，回车，在弹出的窗口点确认（点完自动复制）
+4. 然后在和机器人的私聊窗口，粘贴发送即可
