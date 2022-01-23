@@ -1,4 +1,4 @@
-# 简介
+# 丨简介
 一个原神信息查询Bot插件，该插件不包括本体，应该配合以下Bot并结合[Go-CQhttp](https://github.com/Mrs4s/go-cqhttp)使用：
 + [HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot) 
 + [NoneBot2](https://github.com/nonebot/nonebot2)
