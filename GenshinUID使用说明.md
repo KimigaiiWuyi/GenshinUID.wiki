@@ -35,11 +35,13 @@
 
 # 丨安装（HoshinoBot）
 1、在hoshino/modules目录下执行
-
+```sh
 $ git clone https://github.com/KimigaiiWuyi/GenshinUID.git
+```
 2、进入GenshinUID文件夹内，安装依赖库
-
+```sh
 $ pip3 install -r requirements.txt
+```
 3、在hoshino/config的__bot__.py文件中，添加GenshinUID
 
 4、启动HoshinoBot后，私聊机器人，发送
