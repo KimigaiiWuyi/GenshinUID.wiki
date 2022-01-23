@@ -66,3 +66,12 @@ $ pip3 install -r requirements.txt
 注意事项：可以添加多条，但一次只能添加一条，添加两个字的之后必须带有空格，cookies填入你自己的，并且不要泄露给任何人，如果添加了错误的cookies，会导致一系列问题，如果想删除错误的cookies，请操作sqlite数据库完成，目前已实现Cookies校验，如果校验失败，请检查Cookies是否按照格式输入。
 
 5、进入机器人在的群聊，即可正常使用本插件。
+
+# 丨简易获取米游社Cookies（# 92 [@RemKeeper](https://github.com/RemKeeper)）
+'''sh
+var cookie=document.cookie;var Str_Num = cookie.indexOf('_MHYUUID=');cookie ='添加 '+cookie.substring(Str_Num);var ask=confirm('Cookie:'+cookie+'\n\n按确认，然后粘贴发送给机器人');if(ask==true){copy(cookie);msg=cookie}else{msg='Cancel'}
+'''
+1.复制上面全部代码，然后打开https://bbs.mihoyo.com/ys/
+2.在页面上右键检查或者Ctrl+Shift+i
+3.选择控制台（Console），粘贴，回车，在弹出的窗口点确认（点完自动复制）
+4.然后在和机器人的私聊窗口，粘贴发送即可
