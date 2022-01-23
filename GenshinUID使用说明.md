@@ -1,10 +1,10 @@
-#简介
+# 简介
 一个原神信息查询Bot插件，该插件不包括本体，应该配合以下Bot并结合[Go-CQhttp](https://github.com/Mrs4s/go-cqhttp)使用：
 +[HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot) 
 +[NoneBot2](https://github.com/nonebot/nonebot2)
 
-##已实现的功能列表如下：
-###查询模块
+## 已实现的功能列表如下：
+### 查询模块
 **基于米游社提供的API**
 +原神信息查询（可使用米游社ID、UID、Cookies查询基本信息/深渊信息）
 +原神个人信息（每月统计（获取原石、摩拉数量），当前状态（树脂、宝钱、派遣））
@@ -12,7 +12,7 @@
 +御神签（每日随机）
 +查询词云功能（基于深渊信息、角色信息等输出属于自己的关键词）
 
-###Wiki模块
+### Wiki模块
 **基于[minigg](https://www.minigg.cn/)提供的Api**
 **除了语音查询暂时不能模糊查询以外，其他都可以模糊查询**
 +武器查询（包括查询固定等级的武器信息）
@@ -25,7 +25,7 @@
 +圣遗物查询
 +食物查询
 
-###数据模块
+### 数据模块
 **内部实现以及缓存**
 +添加Cookies
 +查询调用Cookies缓存列表
