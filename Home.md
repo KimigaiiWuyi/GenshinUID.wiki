@@ -69,11 +69,19 @@ $ pip3 install -r requirements.txt
 
 5、进入机器人在的群聊，即可正常使用本插件。
 
-# 丨简易获取米游社Cookies（[#92](https://github.com/KimigaiiWuyi/GenshinUID/issues/92) [@RemKeeper](https://github.com/RemKeeper)）
+# 丨获取米游社Cookies（[#92](https://github.com/KimigaiiWuyi/GenshinUID/issues/92) [@RemKeeper](https://github.com/RemKeeper)）
 ```sh
-var cookie=document.cookie;var Str_Num = cookie.indexOf('_MHYUUID=');cookie ='添加 '+cookie.substring(Str_Num);var ask=confirm('Cookie:'+cookie+'\n\n按确认，然后粘贴发送给机器人');if(ask==true){copy(cookie);msg=cookie}else{msg='Cancel'}
+var cookie=document.cookie;
+var Str_Num = cookie.indexOf('_MHYUUID=');
+cookie ='添加 '+cookie.substring(Str_Num);
+var ask=confirm('Cookie:'+cookie+'\n\n按确认，然后粘贴发送给机器人');
+if(ask==true)
+    {copy(cookie);
+        msg=cookie}
+else
+    {msg='Cancel'}
 ```
-1.复制上面全部代码，然后打开https://bbs.mihoyo.com/ys/
-2.在页面上右键检查或者Ctrl+Shift+i
-3.选择控制台（Console），粘贴，回车，在弹出的窗口点确认（点完自动复制）
-4.然后在和机器人的私聊窗口，粘贴发送即可
+1、复制上面全部代码，然后打开https://bbs.mihoyo.com/ys/
+2、在页面上右键检查或者Ctrl+Shift+i
+3、选择控制台（Console），粘贴，回车，在弹出的窗口点确认（点完自动复制）
+4、然后在和机器人的私聊窗口，粘贴发送即可
