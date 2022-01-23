@@ -69,7 +69,7 @@ $ pip3 install -r requirements.txt
 
 5、进入机器人在的群聊，即可正常使用本插件。
 
-# 丨简易获取米游社Cookies（#92 [@RemKeeper](https://github.com/RemKeeper)）
+# 丨简易获取米游社Cookies（[#92](https://github.com/KimigaiiWuyi/GenshinUID/issues/92) [@RemKeeper](https://github.com/RemKeeper)）
 ```sh
 var cookie=document.cookie;var Str_Num = cookie.indexOf('_MHYUUID=');cookie ='添加 '+cookie.substring(Str_Num);var ask=confirm('Cookie:'+cookie+'\n\n按确认，然后粘贴发送给机器人');if(ask==true){copy(cookie);msg=cookie}else{msg='Cancel'}
 ```
