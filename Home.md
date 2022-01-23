@@ -53,11 +53,13 @@ $ pip3 install -r requirements.txt
 
 # 丨安装（[NoneBot2](https://github.com/nonebot/nonebot2)）
 1、在插件目录文件夹下执行
-
+```sh
 $ git clone -b nonebot2 https://github.com/KimigaiiWuyi/GenshinUID.git
+```
 2、进入GenshinUID文件夹内，安装依赖库
-
+```sh
 $ pip3 install -r requirements.txt
+```
 3、在Nonebot2的Bot.py文件中，添加GenshinUID的插件目录加载代码。
 
 4、启动NoneBot2后，私聊机器人，发送
@@ -67,10 +69,10 @@ $ pip3 install -r requirements.txt
 
 5、进入机器人在的群聊，即可正常使用本插件。
 
-# 丨简易获取米游社Cookies（# 92 [@RemKeeper](https://github.com/RemKeeper)）
-'''sh
+# 丨简易获取米游社Cookies（#92 [@RemKeeper](https://github.com/RemKeeper)）
+```sh
 var cookie=document.cookie;var Str_Num = cookie.indexOf('_MHYUUID=');cookie ='添加 '+cookie.substring(Str_Num);var ask=confirm('Cookie:'+cookie+'\n\n按确认，然后粘贴发送给机器人');if(ask==true){copy(cookie);msg=cookie}else{msg='Cancel'}
-'''
+```
 1.复制上面全部代码，然后打开https://bbs.mihoyo.com/ys/
 2.在页面上右键检查或者Ctrl+Shift+i
 3.选择控制台（Console），粘贴，回车，在弹出的窗口点确认（点完自动复制）
