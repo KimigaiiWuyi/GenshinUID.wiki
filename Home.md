@@ -89,3 +89,8 @@ else
 # 丨Wiki模块指令列表
 # 丨管理模块指令列表
 # 丨常见问题Q&A
+### 为何添加Cookies一直提示失败？
+1. 确认是按照[获取米游社Cookies](#丨获取米游社Cookies)的方法拿到的CK；
+2. 确认该Cookies对应的米游社账号登陆过`原神`和`米游社`
+3. 确认获取到的Cookies内包括`account_id = xxxxxx`和`cookie_token = xxxxxx`这两条参数
+4. 如果以上均正确，截图后台报错，开issues
