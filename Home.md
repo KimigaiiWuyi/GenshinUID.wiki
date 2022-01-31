@@ -86,7 +86,7 @@ else
 4. 然后在和机器人的私聊窗口，粘贴发送即可
 
 # 丨查询模块指令列表
-<table border="1">
+<table border="1" width = "400">
   <tr>
     <th style="text-align:center;width:20%;">触发词</th>
     <th style="text-align:center;width:30%;">效果</th>
