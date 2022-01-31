@@ -86,48 +86,11 @@ else
 4. 然后在和机器人的私聊窗口，粘贴发送即可
 
 # 丨查询模块指令列表
-<table border="1" width = "400">
-  <tr>
-    <th style="width:20%;">触发词</th>
-    <th style="width:30%;">效果</th>
-    <th style="width:30%;">举例</th>
-    <th style="width:20%;">备注</th>
-  </tr>
-  <tr>
-    <td>uid</td>
-    <td>获取角色信息一览（带武器信息）</td>
-    <td>uid123456789</td>
-    <td>由于米游社限制<br />完整信息需要绑定Cookies</td>
-  </tr>
-  <tr>
-    <td>uid（上期）深渊（9/10/11/12）</td>
-    <td>获取角色深渊总览或单层配队</td>
-    <td>uid123456789深渊<br />uid123456789上期深渊<br />uid123456789上期深渊11<br />uid123456789深渊12</td>
-    <td>由于米游社限制
-完整配队需要绑定Cookies</td>
-  </tr>
-  <tr>
-    <td>mys</td>
-    <td>角色信息（带武器信息，冒险等级）</td>
-    <td>mys123456</td>
-    <td>mysid为米游社通行证<br />由于米游社限制<br />完整信息需要绑定Cookies</td>
-  </tr>
-  <tr>
-    <td>mys（上期）深渊(9/10/11/12)</td>
-    <td>获取角色深渊总览或单层配队</td>
-    <td>mys123456深渊<br />mys123456上期深渊<br />mys123456上期深渊11<br />mys123456深渊12</td>
-    <td>由于米游社限制<br />完整配队需要绑定Cookies</td>
-  </tr>
-  <tr>
-    <td>查询（@群友）</td>
-    <td>查询自己（或者@到的人）角色信息一览</td>
-    <td>查询<br />查询@Wuyi无疑</td>
-    <td>必须绑定过mys/uid<br />由于米游社限制<br />完整信息需要绑定Cookies</td>
-  </tr>
-</table>
-
+![查询模块](https://s2.loli.net/2022/01/31/KCYRSg6PXdNpQ3m.png)
 # 丨Wiki模块指令列表
-# 丨管理模块指令列表
+![Wiki模块](https://s2.loli.net/2022/01/31/2vlZmzyxosEDkFQ.png)
+# 丨数据模块指令列表
+![数据模块](https://s2.loli.net/2022/01/31/23NSZXCFIqts1bj.png)
 # 丨常见问题Q&A
 ### 为何添加Cookies一直提示失败？
 1. 确认是按照[获取米游社Cookies](#丨获取米游社Cookies)的方法拿到的CK；
