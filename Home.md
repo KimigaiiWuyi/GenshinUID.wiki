@@ -88,10 +88,10 @@ else
 # 丨查询模块指令列表
 <table border="1" width = "400">
   <tr>
-    <th style="text-align:center;width:20%;">触发词</th>
-    <th style="text-align:center;width:30%;">效果</th>
-    <th style="text-align:center;width:30%;">举例</th>
-    <th style="text-align:center;width:20%;">备注</th>
+    <th style="width:20%;">触发词</th>
+    <th style="width:30%;">效果</th>
+    <th style="width:30%;">举例</th>
+    <th style="width:20%;">备注</th>
   </tr>
   <tr>
     <td>uid</td>
