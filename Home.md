@@ -88,9 +88,9 @@ else
 # 丨查询模块指令列表
 <table border="1">
   <tr>
-    <th style="text-align:center;width:20%">触发词</th>
+    <th style="text-align:center;width:10%">触发词</th>
     <th style="text-align:center;width:22%">效果</th>
-    <th style="text-align:center;width:28%">举例</th>
+    <th style="text-align:center;width:38%">举例</th>
     <th style="text-align:center;width:30%">备注</th>
   </tr>
   <tr>
