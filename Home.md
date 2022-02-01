@@ -67,6 +67,22 @@ $ pip3 install -r requirements.txt
 
 5、进入机器人在的群聊，即可正常使用本插件。
 
+# 丨安装（[QQ官方频道Bot](https://bot.q.qq.com/wiki/#)）
+
+1、选一个你喜欢的位置，执行以下命令。
+```sh
+$ git clone -b QQGuildBot https://github.com/KimigaiiWuyi/GenshinUID.git
+```
+2、进入文件夹内，安装依赖库
+```sh
+$ pip3 install -r requirements.txt
+```
+3、在Config.yaml文件下，分别修改两个test123的值为你自己申请bot的BotID和BotToken
+
+4、在文件目录下，启动bot
+```sh
+python3 bot.py
+```
 # 丨获取米游社Cookies（[#92](https://github.com/KimigaiiWuyi/GenshinUID/issues/92) [@RemKeeper](https://github.com/RemKeeper)）
 ```sh
 var cookie=document.cookie;
