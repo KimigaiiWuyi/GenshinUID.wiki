@@ -104,9 +104,9 @@ else
 # 丨查询模块指令列表
 ![查询模块](https://s4.ax1x.com/2022/02/02/HEtuJs.png)
 # 丨Wiki模块指令列表
-![Wiki模块](https://s2.loli.net/2022/01/31/2vlZmzyxosEDkFQ.png)
+![Wiki模块](https://s4.ax1x.com/2022/02/02/HEN97F.png)
 # 丨数据模块指令列表
-![数据模块](https://s2.loli.net/2022/01/31/23NSZXCFIqts1bj.png)
+![数据模块](https://s4.ax1x.com/2022/02/02/HENp0U.png)
 # 丨常见问题Q&A
 ### 为何添加Cookies一直提示失败？
 1. 确认是按照[获取米游社Cookies](#丨获取米游社Cookies)的方法拿到的CK；
