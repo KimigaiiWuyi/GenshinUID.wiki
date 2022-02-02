@@ -102,7 +102,7 @@ else
 4. 然后在和机器人的私聊窗口，粘贴发送即可
 
 # 丨查询模块指令列表
-![查询模块](https://s2.loli.net/2022/01/31/KCYRSg6PXdNpQ3m.png)
+![查询模块](https://s4.ax1x.com/2022/02/02/HEtuJs.png)
 # 丨Wiki模块指令列表
 ![Wiki模块](https://s2.loli.net/2022/01/31/2vlZmzyxosEDkFQ.png)
 # 丨数据模块指令列表
