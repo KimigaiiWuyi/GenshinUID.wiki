@@ -108,7 +108,7 @@ else
 **Nonebot2版本的插件，基本上所有功能群聊/私聊都可**
 
 ## 丨查询模块指令列表
-![查询模块](https://s4.ax1x.com/2022/02/02/HEtuJs.png)
+![查询模块](https://s4.ax1x.com/2022/02/04/HeeP8U.png)
 ## 丨Wiki模块指令列表
 ![Wiki模块](https://s4.ax1x.com/2022/02/02/HEN97F.png)
 ## 丨数据模块指令列表
