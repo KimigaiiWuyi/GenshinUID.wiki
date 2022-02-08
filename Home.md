@@ -53,7 +53,10 @@ $ pip3 install -r requirements.txt
 # 丨安装（[NoneBot2](https://github.com/nonebot/nonebot2)）
 1. 在插件目录文件夹下执行
 ```sh
+#Nonebot2 <= alpha-16
 $ git clone -b nonebot2 https://github.com/KimigaiiWuyi/GenshinUID.git
+#Nonebot2 >= beta-1
+$ git clone -b nonebot2-beta1 https://github.com/KimigaiiWuyi/GenshinUID.git
 ```
 2. 进入GenshinUID文件夹内，安装依赖库
 ```sh
