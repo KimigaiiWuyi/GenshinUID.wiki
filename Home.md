@@ -51,7 +51,7 @@ $ pip3 install -r requirements.txt
 5. 进入机器人在的群聊，即可正常使用本插件。
 
 # 丨安装（[NoneBot2](https://github.com/nonebot/nonebot2)）
-1. 在插件目录文件夹下执行
+1. 在插件目录文件夹下执行（Alpha16版本及以下执行上面那一条，Beta1版本执行下面一条）
 ```sh
 #Nonebot2 <= alpha-16
 $ git clone -b nonebot2 https://github.com/KimigaiiWuyi/GenshinUID.git
