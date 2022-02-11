@@ -129,3 +129,7 @@ else
 2. 确认该Cookies对应的米游社账号登陆过`原神`和`米游社`
 3. 确认获取到的Cookies内包括`account_id = xxxxxx`和`cookie_token = xxxxxx`这两条参数
 4. 如果以上均正确，截图后台报错，开issues
+
+### 为何查询正常，但`当前状态`、`每月统计`、`签到`等功能没有反应？
+1. 首先查看控制台报错
+2. 如无报错，考虑是Nonebot2的配置文件中的`COMMAND_START`未配置
