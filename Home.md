@@ -133,3 +133,7 @@ else
 ### 为何查询正常，但`当前状态`、`每月统计`、`签到`等功能没有反应？
 1. 首先查看控制台报错
 2. 如无报错，考虑是Nonebot2的配置文件中的`COMMAND_START`未配置
+
+### 为何Bot启动时，报错类似`No module named 'xxxxx'`？
+1. 依赖未安装，使用命令`pip install xxxxx`即可.
+2. 若无效可尝试`pip3 install xxxxx`或者`pip39 install xxxxx`
