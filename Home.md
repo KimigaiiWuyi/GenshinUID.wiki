@@ -103,8 +103,8 @@ else
 3. 选择控制台（Console），粘贴，回车，在弹出的窗口点确认（点完自动复制）
 4. 然后在和机器人的私聊窗口，粘贴发送即可
 
-# 丨获取米游社Stoken([AutoMihoyoBBS](https://github.com/Womsxd/AutoMihoyoBBS#%E8%8E%B7%E5%8F%96%E7%B1%B3%E6%B8%B8%E7%A4%BECookie)
-**前提**：已经添加过米游社Cookies，并且已经绑定过uid
+# 丨获取米游社Stoken([AutoMihoyoBBS](https://github.com/Womsxd/AutoMihoyoBBS#%E8%8E%B7%E5%8F%96%E7%B1%B3%E6%B8%B8%E7%A4%BECookie))
+**前提**：已经添加过米游社Cookies，并且已经绑定过uid(仅用于米游社币的获取)
 ```sh
 var cookie=document.cookie;
 var ask=confirm('Cookie:'+cookie+'\n\nDo you want to copy the cookie to the clipboard?');
