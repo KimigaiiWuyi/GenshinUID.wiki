@@ -48,6 +48,8 @@ _内部实现以及缓存_
 
 ## 丨安装
 
+_注意，本插件需要**Python 3.9**及以上_
+
 ### 丨[HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot)
 
 1. 在 hoshino/modules 目录下执行
