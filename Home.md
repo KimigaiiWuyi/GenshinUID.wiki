@@ -228,17 +228,7 @@ _内部实现以及缓存_
 
 ## 丨常见问题 Q&A
 
-### 丨为何添加 Cookies 一直提示失败？
-
-1. 确认是按照[获取米游社 Cookies](#丨获取米游社Cookies)的方法拿到的 CK；
-2. 确认该 Cookies 对应的米游社账号登陆过`原神`和`米游社`
-3. 确认获取到的 Cookies 内包括`account_id = xxxxxx`和`cookie_token = xxxxxx`这两条参数
-4. 如果以上均正确，截图后台报错，开 issues
-
-### 丨为何查询正常，但`当前状态`、`每月统计`、`签到`等功能没有反应？
-
-1. 首先查看控制台报错
-2. 如无报错，考虑是 Nonebot2 的配置文件中的`COMMAND_START`未配置
+更多常见问题请看 [FAQ（#226）](https://github.com/KimigaiiWuyi/GenshinUID/issues/226)
 
 ### 丨为何 Bot 启动时，报错类似`No module named 'xxxxx'`？
 
