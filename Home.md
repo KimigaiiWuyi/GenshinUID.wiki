@@ -149,7 +149,7 @@ _内部实现以及缓存_
      'Cookie:' + cookie + '\n\nDo you want to copy the cookie to the clipboard?'
    );
    if (ask == true) {
-     copy('添加stoken' + cookie);
+     copy('添加 stoken' + cookie);
    }
    ```
 
