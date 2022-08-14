@@ -53,7 +53,7 @@ _内部实现以及缓存_
 1. 在 hoshino/modules 目录下执行
 
    ```sh
-   git clone https://github.com/KimigaiiWuyi/GenshinUID.git
+   git clone https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1
    ```
 
 2. 进入 GenshinUID 文件夹内，安装依赖库
@@ -76,9 +76,9 @@ _内部实现以及缓存_
 
    ```sh
    # Nonebot2 <= alpha-16
-   $ git clone -b nonebot2 https://github.com/KimigaiiWuyi/GenshinUID.git
+   $ git clone -b nonebot2 https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1
    # Nonebot2 >= beta-1
-   $ git clone -b nonebot2-beta1 https://github.com/KimigaiiWuyi/GenshinUID.git
+   $ git clone -b nonebot2-beta1 https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1
    ```
 
 2. 进入 GenshinUID 文件夹内，安装依赖库
