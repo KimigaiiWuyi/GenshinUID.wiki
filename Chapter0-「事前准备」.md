@@ -86,9 +86,10 @@ nb create
 
 4. 修改`.env`文件(Bot根目录下)
 
+将下面的内容复制进去
+
 ```shell
--ENVIRONMENT=dev
-+ENVIRONMENT=prod
+ENVIRONMENT=prod
 ```
 
 5. 修改`.env.prod`文件
@@ -109,3 +110,4 @@ COMMAND_SEP=["."]  # 配置命令分割字符
 ```shell
 nb run
 ```
+
