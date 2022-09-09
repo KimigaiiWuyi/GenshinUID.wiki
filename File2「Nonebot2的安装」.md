@@ -1,4 +1,4 @@
-## 丨[NoneBot2](https://github.com/nonebot/nonebot2)
+## [NoneBot2](https://github.com/nonebot/nonebot2)
 
 1. 在插件目录文件夹下执行（Alpha16 版本及以下执行上面那一条，Beta1 版本执行下面一条）
 
