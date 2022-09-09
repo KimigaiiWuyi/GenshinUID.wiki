@@ -17,6 +17,6 @@
 
 3. 在 Nonebot2 的 Bot.py 文件中，添加 GenshinUID 的插件目录加载代码。
 
-4. 启动 NoneBot2 后，私聊机器人，发送`添加 cookies`(方法：[获取米游社 Cookies](#丨获取米游社cookies92-remkeeper))
+4. 启动 NoneBot2 后，私聊机器人，发送`添加 cookies`(方法：[获取米游社 Cookies](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File3%E3%80%8CCK%E5%92%8CSK%E7%9A%84%E8%8E%B7%E5%8F%96%E6%96%B9%E6%B3%95%E3%80%8D))
 
 5. 进入机器人在的群聊，即可正常使用本插件。
