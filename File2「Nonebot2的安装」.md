@@ -1,12 +1,10 @@
 ## [NoneBot2](https://github.com/nonebot/nonebot2)
 
-1. 在插件目录文件夹下执行（Alpha16 版本及以下执行上面那一条，Beta1 版本执行下面一条）
+1. 在插件目录文件夹下执行
 
    ```sh
-   # Nonebot2 <= alpha-16
-   $ git clone -b nonebot2 https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1
-   # Nonebot2 >= beta-1
-   $ git clone -b nonebot2-beta1 https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1
+   # Nonebot2 >= beta-4
+   $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1
    ```
 
 2. 进入 GenshinUID 文件夹内，安装依赖库
