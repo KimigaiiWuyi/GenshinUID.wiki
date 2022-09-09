@@ -1,0 +1,11 @@
+理论上启动Bot将会立即开始下载缺失资源（**下载站由[@miniGG](https://www.minigg.cn/)提供，感谢！**）
+
+如果下载实在过于缓慢甚至直接失败，可以尝试使用资源包
+
+下载后覆盖插件目录下`resource`文件夹即可
+
+> // GenshinUID 3.1资源包地址
+>
+> https://down.2654.us/api/public/dl/wCWUePJB
+
+该资源包存储由群友[@H12120](https://github.com/H12120)提供。
