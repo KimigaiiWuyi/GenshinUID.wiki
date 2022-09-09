@@ -14,3 +14,5 @@
 [File3 「CK和SK的获取方法」](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File3%E3%80%8CCK%E5%92%8CSK%E7%9A%84%E8%8E%B7%E5%8F%96%E6%96%B9%E6%B3%95%E3%80%8D)
 
 [File4 「资源包」](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File4%E3%80%8C%E8%B5%84%E6%BA%90%E5%8C%85%E3%80%8D)
+
+[File5 「指令列表」](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File5-%E3%80%8C%E6%8C%87%E4%BB%A4%E5%88%97%E8%A1%A8%E3%80%8D)
