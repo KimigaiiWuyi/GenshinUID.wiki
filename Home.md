@@ -3,6 +3,8 @@
 - [HoshinoBot](https://github.com/Ice-Cirno/HoshinoBot)
 - [NoneBot2](https://github.com/nonebot/nonebot2)
 
+----
+
 [File0 「事前准备」](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File0%E3%80%8C%E4%BA%8B%E5%89%8D%E5%87%86%E5%A4%87%E3%80%8D)
 
 [File1 「HoshinoBot的安装」](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File1%E3%80%8CHoshinoBot%E7%9A%84%E5%AE%89%E8%A3%85%E3%80%8D)
