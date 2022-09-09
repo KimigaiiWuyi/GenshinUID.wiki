@@ -4,7 +4,7 @@
 
    ```sh
    # Nonebot2 >= beta-4
-   $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1
+   $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
    ```
 
 2. 进入 GenshinUID 文件夹内，安装依赖库
