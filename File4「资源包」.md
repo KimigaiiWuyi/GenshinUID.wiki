@@ -2,7 +2,7 @@
 
 如果下载实在过于缓慢甚至直接失败，可以尝试使用资源包
 
-下载后覆盖插件目录下`resource`文件夹即可（如果你是 nonebot2 则需要覆盖 `data/GenshinUID/resource`）
+下载后覆盖插件目录下`resource`文件夹即可（如果你是 nonebot2 则需要覆盖运行目录的 `data/GenshinUID/resource`）
 
 > // GenshinUID 3.1资源包地址
 >
