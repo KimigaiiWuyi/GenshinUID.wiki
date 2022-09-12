@@ -12,8 +12,8 @@
 ### （建议）git clone 本仓库后安装
 
    ```sh
-   $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
-   $ pip3 install --editable ./GenshinUID
+   $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch GenshinUID-nonebot2
+   $ pip3 install --editable ./GenshinUID-nonebot2
    ```
 
 ### 加载和使用
