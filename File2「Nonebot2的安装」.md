@@ -38,5 +38,5 @@
 #### git clone 本仓库后安装的
 
   ```sh
-  $ cd GenshinUID
+  $ cd GenshinUID-nonebot2
   $ git pull
