@@ -5,8 +5,8 @@
 ### 直接git clone
 
 ```sh
-   $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
-   ```
+$ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
+```
 
 ### 使用 pip/nb-cli 直接从 GitHub 安装
 
