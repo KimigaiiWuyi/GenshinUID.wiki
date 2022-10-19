@@ -9,5 +9,7 @@
 > ~~https://down.2654.us/api/public/dl/wCWUePJB~~ # 已废弃
 >
 > https://file.hljone.cn/resource3.1.tar #2022.10.19更新
+> 
+> https://sg.2355.eu.org/resource3.1.tar #2022.10.19更新
 
 该资源包存储由群友[@H12120](https://github.com/H12120)提供。
