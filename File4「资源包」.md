@@ -6,7 +6,7 @@
 
 > // GenshinUID 3.1资源包地址
 >
-> ~~https://down.2654.us/api/public/dl/wCWUePJB~~
+> ~~https://down.2654.us/api/public/dl/wCWUePJB~~ # 已废弃
 >
 > https://file.hljone.cn/resource3.1.tar #2022.10.19更新
 
