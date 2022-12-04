@@ -1,5 +1,6 @@
 ### 1.安装Nonebot2
  - `adapter`选择`qqguild`
+ - 参考[NoneBot2安装文档](https://v2.nonebot.dev/docs/start/installation)
 
 ### 2.安装插件和依赖
 
