@@ -2,7 +2,7 @@
  - `adapter`选择`qqguild`
 
 ### 2.安装插件和依赖
- - 参照 File2 「Nonebot2的安装」
+ - 参照 [File2 「Nonebot2的安装」](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File2%E3%80%8CNonebot2%E7%9A%84%E5%AE%89%E8%A3%85%E3%80%8D)
 
 ### 3.配置`.env`
 `.env`的配置参考如下
