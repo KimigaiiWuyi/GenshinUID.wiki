@@ -4,7 +4,7 @@
 ### 2.安装插件和依赖
 
 ```sh
-$ git clone -b QQGuildBot https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
+git clone -b QQGuildBot https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
 ```
 
 ### 3.配置`.env`
