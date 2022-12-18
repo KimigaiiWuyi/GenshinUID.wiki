@@ -11,5 +11,7 @@
 > https://file.hljone.cn/resource3.1.tar #2022.10.19更新
 > 
 > https://sg.2355.eu.org/resource3.1.tar #2022.10.19更新
+> 
+> https://tmp.link/f/639de95791b4d #2022.12.18更新 3.3资源包
 
 该资源包存储由群友[@H12120](https://github.com/H12120)提供。
