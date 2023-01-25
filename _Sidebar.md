@@ -1,5 +1,3 @@
-# 指南
-
 ## 环境
 
 - [Python](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File0%E3%80%8C%E4%BA%8B%E5%89%8D%E5%87%86%E5%A4%87%E3%80%8D#python%E7%8E%AF%E5%A2%83%E7%9A%84%E5%AE%89%E8%A3%85)
