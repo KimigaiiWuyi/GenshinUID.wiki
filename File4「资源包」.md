@@ -16,6 +16,8 @@
 >
 > https://sg.hljone.com/resource3.3.tar # 3.3资源包
 > 
+> https://file.microgg.cn/KimigaiiWuyi/ # 资源站
+> 
 > https://sg.hljone.com/KimigaiiWuyi/resource/ # 资源镜像站
 
 该资源包存储由群友[@H12120](https://github.com/H12120)提供。
