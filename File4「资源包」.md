@@ -8,13 +8,15 @@
 >
 > ~~https://down.2654.us/api/public/dl/wCWUePJB~~ # 已废弃
 >
-> https://file.hljone.cn/resource3.1.tar #2022.10.19更新
+> ~~https://file.hljone.cn/resource3.1.tar #2022.10.19更新~~
 > 
-> https://sg.2355.eu.org/resource3.1.tar #2022.10.19更新
+> ~~https://sg.2355.eu.org/resource3.1.tar #2022.10.19更新~~
 > 
-> https://tmp.link/f/639de95791b4d #2022.12.18更新 3.3资源包
+> ~~https://tmp.link/f/639de95791b4d #2022.12.18更新 3.3资源包~~
 >
-> https://sg.hljone.com/resource3.3.tar # 3.3资源包
+> ~~https://sg.hljone.com/resource3.3.tar # 3.3资源包~~
+>
+> https://www.123pan.com/s/St4DVv-rrcjH # 3.4资源包  提取码:Wuyi
 > 
 > https://file.microgg.cn/KimigaiiWuyi/ # 资源站
 > 
