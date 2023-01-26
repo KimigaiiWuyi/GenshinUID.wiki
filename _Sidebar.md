@@ -30,4 +30,4 @@
 ## 相关链接
 
 - [go-cqhttp 文档](https://docs.go-cqhttp.com)
-- [QQ 群：Genshin Bot Group（929275476）](https://jq.qq.com/?_wv=1027&k=92NCvHPB)
+- QQ 群：[Genshin Bot Group（929275476）](https://jq.qq.com/?_wv=1027&k=92NCvHPB)
