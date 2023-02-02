@@ -2,7 +2,7 @@
 
 **三选一即可**
 
-### 直接git clone
+### 直接git clone（建议）
 
 ```sh
 $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
@@ -17,7 +17,7 @@ $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuy
    $ nb plugin install git+https://github.com/KimigaiiWuyi/GenshinUID.git@nonebot2-beta1#egg=GenshinUID
    ```
 
-### （建议）git clone 本仓库后安装
+### git clone 本仓库后安装
 
    ```sh
    $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch GenshinUID-nonebot2
