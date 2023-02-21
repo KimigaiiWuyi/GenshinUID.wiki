@@ -34,6 +34,10 @@ $ git clone -b nonebot2-beta1 https://ghproxy.com/https://github.com/KimigaiiWuy
 
 ### 更新插件
 
+### 直接git clone的
+
+群内或私聊发送`gs更新`即可
+
 #### 使用 pip/nb-cli 直接从 GitHub 安装的
 
    ```sh
