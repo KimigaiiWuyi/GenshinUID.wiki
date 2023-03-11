@@ -25,7 +25,7 @@ git clone -b v4-nonebot2 https://ghproxy.com/https://github.com/KimigaiiWuyi/Gen
 
 3. 回到{Bot目录}下，使用命令`nb run`启动Bot
 
-#### 2.安装Core（自动安装模式）
+#### 2.安装Core（**自动**安装模式）
 
 **以下命令均需要Bot的SU权限**
 
