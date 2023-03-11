@@ -32,6 +32,28 @@ git clone -b v4-nonebot2 https://ghproxy.com/https://github.com/KimigaiiWuyi/Gen
 1. 确保Bot正常启动，使用命令`gs一键安装`（需要Bot的SU权限）
 2. 等待安装完成后使用命令`启动core`
 
+#### 2.安装Core（**手动**安装模式）
+
+**以下命令均需要Bot的SU权限**
+
+1. 在{Bot目录}的上级（例如你的bot目录为./~/nb2,则cd至./~处）
+2. 输入安装core命令（前提安装过git）
+
+```sh
+git clone https://ghproxy.com/https://github.com/Genshin-bots/gsuid-core.git --depth=1 --single-branch
+```
+
+3. cd进入gsuid_core文件夹，执行`pip install poetry`
+4. 执行`poetry install`安装依赖
+5. 安装所需插件
+
+```sh
+# 安装v4 GenshinUID
+cd gsuid_core
+cd plugins
+git clone -b v4 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
+```
+
 ## 导入v3数据（可选）
 
 **如果自动安装的话，{Core目录}应该位于{Bot目录}的上级**
