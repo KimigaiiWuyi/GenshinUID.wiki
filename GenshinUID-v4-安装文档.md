@@ -54,6 +54,17 @@ cd plugins
 git clone -b v4 https://ghproxy.com/https://github.com/KimigaiiWuyi/GenshinUID.git --depth=1 --single-branch
 ```
 
+## 启动v4
+
+### 手动启动
+
+1. 在gsuid_core文件夹内`poetry run python core.py`
+2. 在Bot文件夹内`nb run`
+
+### 自动启动
+
+暂不可用
+
 ## 导入v3数据（可选）
 
 **如果自动安装的话，{Core目录}应该位于{Bot目录}的上级**
