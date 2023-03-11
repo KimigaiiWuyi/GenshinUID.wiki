@@ -10,7 +10,7 @@
 - [Linux 下部署一个公主连结 qq 群聊机器人（pcrbot，原页面已修改）↗️](https://github.com/pcrbot/cn.pcrbot.com/blob/816302efb6def38e9479af6009fd6476480ae02d/source/_posts/deploy-a-priconne-bot-on-linux.md)
 
 ## [NoneBot2](https://v2.nonebot.dev)
-
+- [GenshinUID-v4 安装文档](https://github.com/KimigaiiWuyi/GenshinUID/wiki/GenshinUID-v4-%E5%AE%89%E8%A3%85%E6%96%87%E6%A1%A3#%EF%B8%8Fgenshinuid-v4---%E5%AE%89%E8%A3%85%E6%96%87%E6%A1%A3)
 - [GenshinUID 的安装](https://github.com/KimigaiiWuyi/GenshinUID/wiki/File2%E3%80%8CNonebot2%E7%9A%84%E5%AE%89%E8%A3%85%E3%80%8D)
 - [NoneBot2 文档↗️](https://v2.nonebot.dev/docs)
 - [【零基础QQ机器人】开源项目 NoneBot2.0.0RC 全平台保姆级新手教学（bilibili BV1984y1b7JY）↗️](https://bilibili.com/video/BV1984y1b7JY)
