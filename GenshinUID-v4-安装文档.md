@@ -34,6 +34,7 @@ git clone -b v4-nonebot2 https://ghproxy.com/https://github.com/KimigaiiWuyi/Gen
 
 #### 2.安装Core（**手动**安装模式）
 可以参考[gsuid_core](https://github.com/Genshin-bots/gsuid_core)的readme
+
 **以下命令均需要Bot的SU权限**
 
 1. 在{Bot目录}的上级（例如你的bot目录为./~/nb2,则cd至./~处）
